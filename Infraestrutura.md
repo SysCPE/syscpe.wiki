@@ -1,3 +1,8 @@
+Ideia: deixar a aplicação mais portátil possível para que possa ser inserida em diferentes infraestruturas.
+- Container p/ rodar o back-end
+- ORM p/ comunicar com o banco de dados
+
+
 # Heroku:
 - Suporta todas as principais linguagens (Node, Python, Java, Go, etc.)
 - Dyno gratuito com 550 (1000, caso a conta seja ativada com cartão de crédito) horas mensais
@@ -18,3 +23,8 @@
 - Hospedagem gratuita(?) pela Vercel (talvez não para uma organização do GitHub)
 - Usa funções como serviço "por baixo dos panos"
 
+# Aplicação estática armazenada no Hostgator/Next
+- Compilar a aplicação Next.js estaticamente e servimos pelo Hostgator
+- Back-end do Next seria rodado em algum container com Node
+- Banco de dados MySQL do Hostgator
+- Dá pra usar alguma ORM de Node como a Sequelize
