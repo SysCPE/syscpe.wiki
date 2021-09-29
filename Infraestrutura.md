@@ -2,6 +2,15 @@ Ideia: deixar a aplicação mais portátil possível para que possa ser inserida
 - Container p/ rodar o back-end
 - ORM p/ comunicar com o banco de dados
 
+# Stack:
+- Front-end:
+  - React/TS
+- Back-end:
+  - Node/TS
+  - Framework Koa
+  - ORM Sequelize
+  - BD PostgreSQL
+  - Docker & docker-compose
 
 # Heroku:
 - Suporta todas as principais linguagens (Node, Python, Java, Go, etc.)
