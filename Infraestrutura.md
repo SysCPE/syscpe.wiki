@@ -15,7 +15,7 @@ Ideia: deixar a aplicação mais portátil possível para que possa ser inserida
 # Opções de hosting:
 - Site estático:
   - GitHub pages
-  - 
+  - Hostgator (o cursinho tem o plano P)
 - Container:
   - AWS: [EC2](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=tier%2312monthsfree%7Ctier%23always-free&awsf.Free%20Tier%20Categories=categories%23databases%7Ccategories%23containers) (750h/mes por um ano)
   - [Heroku](https://www.heroku.com/dynos) (450h/mes, sleep depois de 30 min)
@@ -23,6 +23,7 @@ Ideia: deixar a aplicação mais portátil possível para que possa ser inserida
   - AWS: [Amazon RDS](https://aws.amazon.com/free/?all-free-tier.sort-by=item.additionalFields.SortRank&all-free-tier.sort-order=asc&awsf.Free%20Tier%20Types=tier%2312monthsfree%7Ctier%23always-free&awsf.Free%20Tier%20Categories=categories%23databases%7Ccategories%23containers) (750h/mes por um ano)
   - Azure: [Azure DB for PostgreSQL](https://azure.microsoft.com/en-us/free/?v=a&adobe_mc_sdid=SDID%3D2180E4E6823911B5-1B33968DEFA12049%7CMCORGID%3DEA76ADE95776D2EC7F000101%40AdobeOrg%7CTS%3D1632953841&adobe_mc_ref=https%3A%2F%2Fwww.google.com%2F) (750h/mes por um ano)
   - [Heroku](https://www.heroku.com/pricing#data-services) (1GiB ou 10k linhas)
+  - Hostgator (MySQL)
 
 
 # Heroku:
