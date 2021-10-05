@@ -4,15 +4,19 @@ Esse documento explicita o modelo de negócios do Cursinho Popular EACH USP (CPE
 
 # Organização
 
-Essa seção comenta brevemente a organização geral do cursinho do syscpe e apresenta os dados que cada membro deve possuir.
+Essa seção comenta brevemente a organização geral do cursinho do syscpe e apresenta os dados que cada membro deve possuir. 
+
+``É importante que cada membro possua um nrCPE para que mesmo que mude de bloco por alguma razão, possa ser lembrado por esse identificador.``
 
 ## 1. **Bloco Administrativo**
+<details>
+<summary></summary>
 
   Formado por departamentos, compostos por voluntários, 
   sendo que cada voluntário pode estar somente em um departamento. Porém, podem estar em vários GTs (grupos de trabalhos),
   que são grupos auto-regulados para realizar uma tarefa específica.
 
-  ### Dados dos membros:
+  ### Dados dos membros
 
 * Email
 * Nome
@@ -27,13 +31,17 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 * Qual semestre
 * Período
 
+</details>
+
 ## 2. **Bloco Docente**
+<details>
+<summary></summary>
 
   Professores e plantonistas voluntários, que devem participar em pelo menos uma aula ou plantão, respectivamente.
   
   As disciplinas oferecidas podem ser específicas de uma turma, ou de todas.
 
-  ### Dados dos membros:
+  ### Dados dos membros
 
 * Email
 * Nome
@@ -43,12 +51,16 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 * Gênero
 * Data de nascimento
 
+</details>
+
 ## 3. **Bloco Discente**
+<details>
+<summary></summary>
   
   Alunos selecionados por uma prova e análise socioeconômica. O aluno deve ter uma certa presença mensal para contiuar matriculado.
   Alunos são matriculados em somente uma turma, mas podem pedir transferência.
 
-  ### Dados dos membros:
+  ### Dados dos membros
 
 * Email
 * Nome
@@ -65,21 +77,130 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 * Onde concluiu o ensino médio (escola particular/escola pública/ETEC)
 * Renda total familiar
 
-# Departamentos do bloco administrativo
+</details>
 
-Essa seção explicita em mais detalhes o funcionamento de cada departamento dentro do bloco administrativo mostrado na seção acima.
+# Requisitos funcionais
 
-## Comunicação e Marketing
+## Gerenciamento de turmas e discentes
+<details>
+<summary></summary>
 
-## Gestão de Pessoas
+### Registro de Aluno
 
-## Inovação e Tecnologia
+- Dados
+  - Mesmos dados do processo seletivo
+  - Turma que ele está (ou esteve anteriormente) matriculado
+  - Data de entrada no CPE
+  - Data de entrada na turma atual
+  - Data de saída da turma anterior (caso houver)
+  - Motivo de saída da turma anterior
+  - Aprovações em vestibulares se houver (curso/modalidade/instituição)
 
-## Jurídico-Financeiro
+- Funções
+  - Cadastrar/Alterar/Excluir(exclusão soft)
+  - Transferir aluno de turma
+  - Um método/funcionalidade de marcar presença no dia letivo da turma e apurar a evasão/faltas do alunos no fim do mês
 
-## Pedagógico
+- Informações importantes
+  - Um aluno só deve estar em uma turma simultaneamente
+  - Um aluno pode ser “aluno” quantas vezes quiser/for matriculado, desde que em anos diferentes
 
-## Projetos
+### Registro de Turma
+- Dados
+  - Período
+  - Horário
+  - Modalidade (Extensiva/Intensiva/Revisão)
+  - Semestre/Ano
 
-## Diretoria
+- Funções
+  - Cadastrar/Alterar/Desabilitar
+  - Relatório da frequência da turma
+
+- Informações importantes
+  - Uma turma deve ter máximo 65 alunos
+
+</details>
+
+## Gerenciamento de docentes e disciplinas
+
+``O Gerenciamento abaixo deve ser realizado apenas pelos departamentos de Gestão de Pessoas e Pedagógico``
+
+<details>
+<summary></summary>
+
+
+### Registro de Disciplina
+
+- Dados
+  - Nome da Disciplina
+  - Área do Conhecimento
+  - Modalidade (Aula/Plantão)
+  - Turmas para qual a disciplina é lecionada
+
+- Funções
+  - Cadastrar/Alterar/Desabilitar
+  - Alocar disciplina em uma turma
+
+### Registro de Docente/Plantonista
+
+- Dados
+  - Mesmos dados do processo seletivo
+  - Disciplina(s) que ele está lecionando
+  - Curso e nível de formação
+  - Data de entrada no CPE
+  - Data de saída do CPE
+- Funções
+  - Cadastrar/Alterar/Excluir(exclusão soft)
+  - Alocar/Desalocar docente em disciplina (data de início e data de fim)
+- Informações importantes
+  - Um professor pode lecionar diversas disciplinas
+</details>
+
+## Gerenciamento de administrativo e departamentos
+<details>
+<summary></summary>
+
+
+### Registro de Pessoa do Administrativo
+
+- Dados
+  - Mesmos dados do processo seletivo
+  - Posição e departamento atual (e anteriores)
+  - Login
+- Funções
+  - Cadastrar/Alterar/Realizar desligamento(exclusão soft)
+  - Atribuir licença administrativa (afastamento temporário) (somente GP pode executar)
+  - Gerar certificado (um arquivo detalhando todo o histórico/fluxo do membro pelo CPE desde sua entrada até sua saída) (somente JF pode executar)
+
+### Registro de Departamento
+
+- Dados
+  - Nome do Departamento
+  - Diretoria atual (1 ou 2 pessoas) e histórico de Diretoria Anterior
+  - Membros atuais e histórico de membros anteriores
+  - Data de Criação
+- Funções
+  - Criar/Alterar/Excluir(exclusão soft)
+  - Alocar/Desalocar membros (somente GP pode executar)
+- Informações importantes
+  - Um departamento pode ter inúmeros membros
+  - Um membro administrativo só pode estar em um departamento por vez
+  - Um departamento por ter uma diretoria individual ou então uma diretoria conjunta (co-diretoria)
+
+### Registro de GT (Grupo de Trabalho)
+
+- Dados
+  - Nome do GT
+  - Descrição do GT
+  - Membros atuais e histórico de membros anteriores
+  - Data de criação e encerramento
+- Funções
+  - Criar/Alterar/Encerrar GT
+  - Alocar/Desalocar membros
+- Informações importantes
+  - Um GT pode ter inúmeros membros
+  - Um membro pode estar em diversos GTs simultaneamente
+  - Um GT não possui estrutura de diretoria
+
+</details>
 
