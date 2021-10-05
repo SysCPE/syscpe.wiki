@@ -2,6 +2,10 @@
 
 Esse documento explicita o modelo de negócios do Cursinho Popular EACH USP (CPE), que tem como objetivo a preparação de pessoas em situação de vulnerabilidade econômica para exames vestibulares.
 
+Links Importantes:
+
+- [Tabela de permissões de acesso aos dados](https://docs.google.com/spreadsheets/d/1C8wPzsIXiat-98EVXdzeY3GvNiiZg3T_/edit?usp=sharing&ouid=114146282824262600717&rtpof=true&sd=true)
+
 # Organização
 
 Essa seção comenta brevemente a organização geral do cursinho do syscpe e apresenta os dados que cada membro deve possuir. 
