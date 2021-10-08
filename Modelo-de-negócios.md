@@ -199,7 +199,7 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
   - Membros atuais e histórico de membros anteriores
   - Data de criação e encerramento
 - Funções
-  - Criar/Alterar/Encerrar GT
+  - Criar/Alterar/Encerrar GT (Quando encerrar, manter histórico)
   - Alocar/Desalocar membros
 - Informações importantes
   - Um GT pode ter inúmeros membros
