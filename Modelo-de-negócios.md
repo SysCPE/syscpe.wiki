@@ -12,6 +12,8 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ``É importante que cada membro possua um nrCPE para que mesmo que mude de bloco por alguma razão, possa ser lembrado por esse identificador.``
 
+# Escopo fixo
+
 ## 1. **Bloco Administrativo**
 <details>
 <summary></summary>
@@ -36,6 +38,59 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 * Período
 
 </details>
+
+## Gerenciamento de administrativo e departamentos
+<details>
+<summary></summary>
+
+
+### Registro de Pessoa do Administrativo
+
+- Dados
+  - Mesmos dados do processo seletivo
+  - Posição e departamento atual (e anteriores)
+  - Login
+- Funções
+  - Cadastrar/Alterar/Realizar desligamento(exclusão soft) dos dados de algum membro do administrativo
+  - Cadastrar um novo usuário do SysCPE vinculado a um membro que tem seus dados cadastrados
+  - Atribuir licença administrativa (afastamento temporário) (somente GP pode executar)
+  - Gerar certificado (um arquivo detalhando todo o histórico/fluxo do membro pelo CPE desde sua entrada até sua saída) (somente JF pode executar)
+
+### Registro de Departamento
+
+- Dados
+  - Nome do Departamento
+  - Diretoria atual (1 ou 2 pessoas) e histórico de Diretoria Anterior
+  - Membros atuais e histórico de membros anteriores
+  - Data de Criação
+- Funções
+  - Criar/Alterar/Excluir(exclusão soft)
+  - Alocar/Desalocar membros (somente GP pode executar)
+- Informações importantes
+  - Um departamento pode ter inúmeros membros
+  - Um membro administrativo só pode estar em um departamento por vez
+  - Um departamento por ter uma diretoria individual ou então uma diretoria conjunta (co-diretoria)
+
+### Registro de GT (Grupo de Trabalho)
+
+- Dados
+  - Nome do GT
+  - Descrição do GT
+  - Membros atuais e histórico de membros anteriores
+  - Data de criação e encerramento
+- Funções
+  - Criar/Alterar/Encerrar GT (Quando encerrar, manter histórico)
+  - Alocar/Desalocar membros
+- Informações importantes
+  - Um GT pode ter inúmeros membros
+  - Um membro pode estar em diversos GTs simultaneamente
+  - Um GT não possui estrutura de diretoria
+
+</details>
+
+----
+
+# Escopo variável
 
 ## 2. **Bloco Docente**
 <details>
@@ -159,53 +214,3 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 - Informações importantes
   - Um professor pode lecionar diversas disciplinas
 </details>
-
-## Gerenciamento de administrativo e departamentos
-<details>
-<summary></summary>
-
-
-### Registro de Pessoa do Administrativo
-
-- Dados
-  - Mesmos dados do processo seletivo
-  - Posição e departamento atual (e anteriores)
-  - Login
-- Funções
-  - Cadastrar/Alterar/Realizar desligamento(exclusão soft) dos dados de algum membro do administrativo
-  - Cadastrar um novo usuário do SysCPE vinculado a um membro que tem seus dados cadastrados
-  - Atribuir licença administrativa (afastamento temporário) (somente GP pode executar)
-  - Gerar certificado (um arquivo detalhando todo o histórico/fluxo do membro pelo CPE desde sua entrada até sua saída) (somente JF pode executar)
-
-### Registro de Departamento
-
-- Dados
-  - Nome do Departamento
-  - Diretoria atual (1 ou 2 pessoas) e histórico de Diretoria Anterior
-  - Membros atuais e histórico de membros anteriores
-  - Data de Criação
-- Funções
-  - Criar/Alterar/Excluir(exclusão soft)
-  - Alocar/Desalocar membros (somente GP pode executar)
-- Informações importantes
-  - Um departamento pode ter inúmeros membros
-  - Um membro administrativo só pode estar em um departamento por vez
-  - Um departamento por ter uma diretoria individual ou então uma diretoria conjunta (co-diretoria)
-
-### Registro de GT (Grupo de Trabalho)
-
-- Dados
-  - Nome do GT
-  - Descrição do GT
-  - Membros atuais e histórico de membros anteriores
-  - Data de criação e encerramento
-- Funções
-  - Criar/Alterar/Encerrar GT (Quando encerrar, manter histórico)
-  - Alocar/Desalocar membros
-- Informações importantes
-  - Um GT pode ter inúmeros membros
-  - Um membro pode estar em diversos GTs simultaneamente
-  - Um GT não possui estrutura de diretoria
-
-</details>
-
