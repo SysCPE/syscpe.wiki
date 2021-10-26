@@ -12,7 +12,7 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ``É importante que cada membro possua um nrCPE para que mesmo que mude de bloco por alguma razão, possa ser lembrado por esse identificador.``
 
-# Escopo fixo
+# Escopo principal
 
 ## 1. **Bloco Administrativo**
 <details>
@@ -90,7 +90,7 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ----
 
-# Escopo variável
+# Escopo secundário
 
 ## 2. **Bloco Docente**
 <details>
