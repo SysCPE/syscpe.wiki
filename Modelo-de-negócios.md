@@ -54,7 +54,7 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
   - Cadastrar/Alterar/Realizar desligamento(exclusão soft) dos dados de algum membro do administrativo
   - Cadastrar um novo usuário do SysCPE vinculado a um membro que tem seus dados cadastrados
   - Atribuir licença administrativa (afastamento temporário) (somente GP pode executar)
-  - Gerar certificado (um arquivo detalhando todo o histórico/fluxo do membro pelo CPE desde sua entrada até sua saída) (somente JF pode executar)
+  - ~~Gerar certificado (um arquivo detalhando todo o histórico/fluxo do membro pelo CPE desde sua entrada até sua saída) (somente JF pode executar)~~
 
 ### Registro de Departamento
 
