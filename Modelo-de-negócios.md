@@ -88,6 +88,15 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 </details>
 
+## Dúvidas
+
+### Features Implícitas
+
+- Visualização de quais históricos
+- Permissões flexíveis
+- Quando um membro sai de um departamento, a pessoa vai para outro departamento ou ela sai do CPE?
+- Operações sobre a diretoria no sistema
+
 ----
 
 # Escopo secundário
