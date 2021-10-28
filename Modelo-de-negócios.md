@@ -90,15 +90,22 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ## Dúvidas
 
-- Quando um membro sai de um departamento, a pessoa vai para outro departamento ou ela sai do CPE?
+- O que acontece com as pessoas quando deleta um departamento? (talvez ter que tirar os membros antes)
+- Quando um membro é desalocada de um departamento, a pessoa vai para outro departamento ou ela sai do CPE? (talvez ter uma flag de desligado)
 - Quem pode realizar as operações que não estão especificadas
 - Tem uma operação explicita para criar conta no syscpe, depois de ter os dados cadastrados na base de dados
+- Quais campos usar para buscar pessoas?
+- Quando cria departamento, é necessário colocar diretoria e membros na mesma operação? 
+- Quando aloca em um departamento, a pessoa automaticamente é desalocada do anterior o vai ter um departamento "sem departamento"?
+- Quando uma pessoa sai de um grupo de trabalho antes, ela vai para o histórico quando finalizar? 
+- Confirmar tabela de permissões
 
 ### Features Implícitas
 
 - Visualização de quais históricos
 - Permissões flexíveis
 - Operações sobre a diretoria no sistema
+- Cadastro de pessoas com interface que seria um formulário ou em massa, entrando com um csv
 
 
 ----
