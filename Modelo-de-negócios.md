@@ -98,7 +98,11 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 - Quando cria departamento, é necessário colocar diretoria e membros na mesma operação? 
 - Quando aloca em um departamento, a pessoa automaticamente é desalocada do anterior o vai ter um departamento "sem departamento"?
 - Quando uma pessoa sai de um grupo de trabalho antes, ela vai para o histórico quando finalizar? 
-- Confirmar tabela de permissões
+
+### Confirmar
+
+- Tabela de permissões
+- Questão dos alunos e professores no banco
 
 ### Features Implícitas
 
