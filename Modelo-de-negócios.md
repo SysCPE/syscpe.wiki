@@ -90,12 +90,16 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ## Dúvidas
 
+- Quando um membro sai de um departamento, a pessoa vai para outro departamento ou ela sai do CPE?
+- Quem pode realizar as operações que não estão especificadas
+- Tem uma operação explicita para criar conta no syscpe, depois de ter os dados cadastrados na base de dados
+
 ### Features Implícitas
 
 - Visualização de quais históricos
 - Permissões flexíveis
-- Quando um membro sai de um departamento, a pessoa vai para outro departamento ou ela sai do CPE?
 - Operações sobre a diretoria no sistema
+
 
 ----
 
