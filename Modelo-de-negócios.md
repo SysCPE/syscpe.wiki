@@ -90,26 +90,40 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ## Dúvidas
 
-- O que acontece com as pessoas quando deleta um departamento? (talvez ter que tirar os membros antes)
-- Quando um membro é desalocada de um departamento, a pessoa vai para outro departamento ou ela sai do CPE? (talvez ter uma flag de desligado)
-- Quem pode realizar as operações que não estão especificadas
+- O que acontece com as pessoas quando deleta um departamento? 
+  - R = Exclusão normal quando não tem ninguém no grupo
+- Quando um membro é desalocada de um departamento, a pessoa vai para outro departamento ou ela sai do CPE?
+  - R = Ou ela sai do CPE (vai para histórico) ou ela sai e já entra em outro. Ou seja, vamos ter uma operação de tranferência e outra de desligamento.
+- Quem pode realizar as operações que não estão especificadas?
+  - R = A definir
 - Tem uma operação explicita para criar conta no syscpe, depois de ter os dados cadastrados na base de dados
+  - R = Ter duas operações, uma para colocar no banco e outra para criar conta depois
 - Quais campos usar para buscar pessoas?
+  - R = A definir
 - Quando cria departamento, é necessário colocar diretoria e membros na mesma operação? 
+  - R = Cria departamento sem membro, mas pode já colocar as pessoas nele (transferir de outro)
 - Quando aloca em um departamento, a pessoa automaticamente é desalocada do anterior o vai ter um departamento "sem departamento"?
+  - R = NÃO tem um departamento "sem departamento " 
 - Quando uma pessoa sai de um grupo de trabalho antes, ela vai para o histórico quando finalizar? 
-
+  - R = Sim, vai manter
+- Como funcionar o histórico?
+  - R = Vai guardar quando sai de um GT e vai para outro GT; guarda saída, entrada e transferência do departamento
+- Consulta por pessoas mostra membros desligados?
+  - R = Sim
+- Reentrada de membros do sistema
+  - R = Criar tela de reentrada de usuários desligados em um departamento
+ 
 ### Confirmar
 
-- Tabela de permissões
-- Questão dos alunos e professores no banco
+- Tabela de permissões OK
+- Questão dos alunos e professores no banco OK
 
 ### Features Implícitas
 
 - Visualização de quais históricos
-- Permissões flexíveis
-- Operações sobre a diretoria no sistema
+  - Tela de consulta de históricos e opção de baixar os dados e ter histórico na tela de perfil do usuário 
 - Cadastro de pessoas com interface que seria um formulário ou em massa, entrando com um csv
+  - Ter só opção de cadastro em massa
 
 
 ----
