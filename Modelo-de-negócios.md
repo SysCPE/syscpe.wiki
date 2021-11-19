@@ -90,8 +90,11 @@ Essa seção comenta brevemente a organização geral do cursinho do syscpe e ap
 
 ## Dúvidas
 
-- Só membros da EACH podem estar no CPE? 
 
+- Um membro do administrativo tem mais de uma especialização?
+  - R = Sim
+- Só membros administrativo da EACH podem estar no CPE? 
+  - R = Sim 
 - O que acontece com as pessoas quando deleta um departamento? 
   - R = Exclusão normal quando não tem ninguém no grupo
 - Quando um membro é desalocada de um departamento, a pessoa vai para outro departamento ou ela sai do CPE?
