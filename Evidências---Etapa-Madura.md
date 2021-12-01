@@ -1,12 +1,12 @@
 Critérios de avaliação
 * Código:
   * tracking
-* * testes automatizados
-* * cobertura de testes
-* * pipeline de CI/CD (testes + entregável)
-* * artefatos para continuidade do projeto
+  * testes automatizados
+  * cobertura de testes
+  * pipeline de CI/CD (testes + entregável)
+  * artefatos para continuidade do projeto
 * Equipe
-* * TDD
-* * auto organização ("coach invisível")
+  * TDD
+  * auto organização ("coach invisível")
 * Projeto
-* * demais entregas
+  * demais entregas
