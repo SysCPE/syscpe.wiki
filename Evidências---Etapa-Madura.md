@@ -1,6 +1,6 @@
 Critérios de avaliação
 * Código:
-* * tracking
+  * tracking
 * * testes automatizados
 * * cobertura de testes
 * * pipeline de CI/CD (testes + entregável)
