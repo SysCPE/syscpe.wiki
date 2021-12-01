@@ -6,7 +6,10 @@ Critérios de avaliação
 * Código:
   * tracking
   * testes automatizados
+    * testes unitários
+          ![](https://drive.google.com/file/d/1preW3f8qeGO-Q1EEdgQrrFmkLtw0y_df/view?usp=sharing)  
   * cobertura de testes
+    ![](https://drive.google.com/file/d/1preW3f8qeGO-Q1EEdgQrrFmkLtw0y_df/view?usp=sharing)
   * pipeline de CI/CD (testes + entregável)
   * artefatos para continuidade do projeto
 * Equipe
