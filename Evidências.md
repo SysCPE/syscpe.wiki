@@ -19,6 +19,9 @@ Critérios de avaliação
   * artefatos para continuidade do projeto
 * Equipe
   * TDD
+    PR:
+
+    ![](https://media.discordapp.net/attachments/903801857355436047/916423976123793418/unknown.png)
   * auto organização ("coach invisível")
 * Projeto
   * demais entregas
