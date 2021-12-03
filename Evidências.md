@@ -6,6 +6,7 @@ Critérios de avaliação
 * Código:
   * tracking
   * testes automatizados
+
     ![](https://cdn.discordapp.com/attachments/903801857355436047/916420844543176734/unknown.png)
   * cobertura de testes
     * testes unitários
