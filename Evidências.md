@@ -10,8 +10,10 @@ Critérios de avaliação
     ![](https://cdn.discordapp.com/attachments/903801857355436047/916420844543176734/unknown.png)
   * cobertura de testes
     * testes unitários
+
       ![](https://cdn.discordapp.com/attachments/903801857355436047/916420998356693052/unknown.png)
     * testes de integração
+
       ![](https://cdn.discordapp.com/attachments/903801857355436047/916421006405554256/unknown.png)
   * pipeline de CI/CD (testes + entregável)
   * artefatos para continuidade do projeto
