@@ -22,6 +22,8 @@ Critérios de avaliação
     PR:
 
     ![](https://media.discordapp.net/attachments/903801857355436047/916423976123793418/unknown.png)
+    * [COMMIT DO TESTE](https://github.com/SysCPE/syscpe/pull/16/commits/9c71af3b2508168d193932e223a0b37356a77fe0)
+    * [COMMIT DE FUNCIONALIDADE #1](https://github.com/SysCPE/syscpe/pull/16/commits/c40c43cabdef41d28e6a2b12d40df72c819a5c5a)
   * auto organização ("coach invisível")
 * Projeto
   * demais entregas
