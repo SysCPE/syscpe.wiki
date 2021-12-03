@@ -24,6 +24,8 @@ Critérios de avaliação
     ![](https://media.discordapp.net/attachments/903801857355436047/916423976123793418/unknown.png)
     * [COMMIT DO TESTE](https://github.com/SysCPE/syscpe/pull/16/commits/9c71af3b2508168d193932e223a0b37356a77fe0)
     * [COMMIT DE FUNCIONALIDADE #1](https://github.com/SysCPE/syscpe/pull/16/commits/c40c43cabdef41d28e6a2b12d40df72c819a5c5a)
+    * [COMMIT DE FUNCIONALIDADE #2](https://github.com/SysCPE/syscpe/pull/16/commits/5337d4b2084980f01acb910f15ae1c3d0ece42d4)
+    * [COMMIT DE REFACTOR](https://github.com/SysCPE/syscpe/pull/16/commits/11dd4368b600b6542232ae7c0acb8782cb676723)
   * auto organização ("coach invisível")
 * Projeto
   * demais entregas
