@@ -7,9 +7,9 @@ Critérios de avaliação
   * tracking
   * testes automatizados
     * testes unitários
-          ![](https://drive.google.com/file/d/1preW3f8qeGO-Q1EEdgQrrFmkLtw0y_df/view?usp=sharing)  
+      * backend
+        ![](https://cdn.discordapp.com/attachments/887109424601251860/916419055014006804/8465cc3e-a6d2-4b54-badf-1fdcd8511190.png)
   * cobertura de testes
-    ![](https://drive.google.com/file/d/1preW3f8qeGO-Q1EEdgQrrFmkLtw0y_df/view?usp=sharing)
   * pipeline de CI/CD (testes + entregável)
   * artefatos para continuidade do projeto
 * Equipe
