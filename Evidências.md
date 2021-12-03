@@ -6,10 +6,12 @@ Critérios de avaliação
 * Código:
   * tracking
   * testes automatizados
-    * testes unitários
-      * backend
-        ![](https://cdn.discordapp.com/attachments/887109424601251860/916419055014006804/8465cc3e-a6d2-4b54-badf-1fdcd8511190.png)
+    ![](https://cdn.discordapp.com/attachments/903801857355436047/916420844543176734/unknown.png)
   * cobertura de testes
+    * testes unitários
+      ![](https://cdn.discordapp.com/attachments/903801857355436047/916420998356693052/unknown.png)
+    * testes de integração
+      ![](https://cdn.discordapp.com/attachments/903801857355436047/916421006405554256/unknown.png)
   * pipeline de CI/CD (testes + entregável)
   * artefatos para continuidade do projeto
 * Equipe
