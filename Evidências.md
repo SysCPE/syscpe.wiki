@@ -27,9 +27,12 @@ Critérios de avaliação
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918608320179367936/unknown.png)
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918609077590958110/unknown.png)
   * artefatos para continuidade do projeto
+
     * Documentação na Wiki do Repositório
+
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918610393407029248/unknown.png)
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918610614094540890/unknown.png)
+
     * Arquitetura da Informação / Sketches:
       ![](https://media.discordapp.net/attachments/903801857355436047/918612027860189214/unknown.png)
 * Equipe
