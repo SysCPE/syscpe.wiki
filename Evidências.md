@@ -18,12 +18,14 @@ Critérios de avaliação
   * pipeline de CI/CD (testes + entregável)
     * Continuous Integration - Frontend:
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918607726580473936/unknown.png)
+      ![](https://cdn.discordapp.com/attachments/903801857355436047/918609299540934666/unknown.png)
     * Continuous Delivery - Backend:
       ![](https://media.discordapp.net/attachments/903801857355436047/918606272675323934/unknown.png)
       ![](https://media.discordapp.net/attachments/903801857355436047/918606481409077298/unknown.png)
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918606751673245716/unknown.png)
     * Continuous Delivery - Fronend:
       ![](https://cdn.discordapp.com/attachments/903801857355436047/918608320179367936/unknown.png)
+      ![](https://cdn.discordapp.com/attachments/903801857355436047/918609077590958110/unknown.png)
   * artefatos para continuidade do projeto
 * Equipe
   * TDD
