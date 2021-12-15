@@ -1,3 +1,23 @@
+# Processo de desenvolvimento
+O processo de desenvolvimento utilizado para desenvolver as features do back-end foi
+1. Desenvolver o domínio `(src/domain/)`:
+   1. Criar ou atualizar as entidades `(entities/)` envolvidas na feature
+   2. Criar ou atualizar os repositórios `(repositories/)` envolvidos, definindo as assinaturas dos métodos envolvidos na feature
+   3. Criar o caso de uso `(usecases/)` que utilizará os repositórios "abstratos"
+      - Como as nossas features estão muito relacionadas à persistência dos dados, os usecases costumam ser muito simlpes; a lógica mais relevante costuma ficar nas "implementações" dos repositórios.
+      - Provavelmente seria mais interessante colocar as regras de negócios nessa camada, delegando para os repositórios somente as tarefas relacionadas à persistência de dados. Infelizmente a equipe de desenvolvimento percebeu isso tarde demais, resultando em muitas regras de negócios estarem na camada abaixo (por exemplo alocação do departamento, atribuição/remoção a um GT, etc.)
+2. Desenvolver a camada de persistência `(src/database/)`:
+   1. Criar ou atualizar os modelos `(models/)` envolvidos na feature.
+   2. Criar as migrations `(migrations/)` que refletem as alterações feitas em 2.i.
+   3. Inicializar os novos Models e estabelecer as associações (relações de chave estrangeira) entre eles `(index.ts)`.
+      - Temos um exemplo para cada tipo de associação:
+        - 1..1: Relação entre `AdminMember` e `Member`;
+        - 1..N: Relação entre `AdminMember` e `Department`;
+        - N..N: Relação entre `AdminMember` e `WorkGroup`;
+   4. Rodar os testes de integração para verificar que não houve regressão.
+   5. Implementar ou alterar os services `(src/services/)` que "implementam" os repositories para fazer o usecase funcionar.
+   
+ 
 # Clean architecture
 Exemplo de desenvolvimento de feature: Inserção de membros por arquivo CSV
 1. Desenvolvimento do domínio:
