@@ -1,5 +1,5 @@
 # Processo de desenvolvimento
-O processo de desenvolvimento utilizado para desenvolver as features do back-end foi
+Abaixo será descrito o processo completo de desenvolvimento que utilizamos para criar novas features. Para a maioria das features, não foi necessário pasar por esse processo completo, já que se pode reaproveitar arquivos e diretórios criados em features anteriores (por exemplo, as Entities e Models já existiam).
 1. Desenvolver o domínio `(src/domain/)`:
    1. Criar ou atualizar as entidades `(entities/)` envolvidas na feature
    2. Criar ou atualizar os repositórios `(repositories/)` envolvidos, definindo as assinaturas dos métodos envolvidos na feature
