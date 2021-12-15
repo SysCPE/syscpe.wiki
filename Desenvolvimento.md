@@ -16,7 +16,13 @@ O processo de desenvolvimento utilizado para desenvolver as features do back-end
         - N..N: Relação entre `AdminMember` e `WorkGroup`;
    4. Rodar os testes de integração para verificar que não houve regressão.
    5. Implementar ou alterar os services `(src/services/)` que "implementam" os repositories para fazer o usecase funcionar.
-   
+   6. Escrever os testes automatizados para a implementação do service `(src/tests/integration/services/)`
+3. Desenvolver a rota da API `(src/api/)`
+   1. Criar os diretórios que representarão a rota (por exemplo, se a rota for `members/admin/assign-workgroup`, serão criadas os diretórios `api/members/admin/`).
+   2. Criar um arquivo que exporta a função que tratará a rota e implementá-la
+   3. Adicionar essa função no Router do `index.ts` da pasta correspondente (convencionou-se de criar um `index.ts` para cada subdiretório, cada um exportando seu Router).
+   4. Documentar a rota no README
+   5. Escrever testes automatizados para a rota
  
 # Clean architecture
 Exemplo de desenvolvimento de feature: Inserção de membros por arquivo CSV
