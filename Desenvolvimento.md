@@ -12,7 +12,7 @@ Abaixo será descrito o processo completo de desenvolvimento que utilizamos para
    3. Inicializar os novos Models e estabelecer as associações (relações de chave estrangeira) entre eles `(index.ts)`.
       - Temos um exemplo para cada tipo de associação:
         - 1..1: Relação entre `AdminMember` e `Member`;
-        - 1..N: Relação entre `AdminMember` e `Department`;
+        - 1..N: Relação entre `Department` e `AdminMember`;
         - N..N: Relação entre `AdminMember` e `WorkGroup`;
    4. Rodar os testes de integração para verificar que não houve regressão.
    5. Implementar ou alterar os services `(src/services/)` que "implementam" os repositories para fazer o usecase funcionar.
