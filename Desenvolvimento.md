@@ -1,4 +1,4 @@
-# Processo de desenvolvimento
+# Processo de desenvolvimento (backend)
 Abaixo será descrito o processo completo de desenvolvimento que utilizamos para criar novas features. Para a maioria das features, não foi necessário pasar por esse processo completo, já que se pode reaproveitar arquivos e diretórios criados em features anteriores (por exemplo, as Entities e Models já existiam).
 1. Desenvolver o domínio `(src/domain/)`:
    1. Criar ou atualizar as entidades `(entities/)` envolvidas na feature
@@ -24,7 +24,7 @@ Abaixo será descrito o processo completo de desenvolvimento que utilizamos para
    4. Documentar a rota no README
    5. Escrever testes automatizados para a rota
  
-# Clean architecture
+# Clean architecture (deprecated)
 Exemplo de desenvolvimento de feature: Inserção de membros por arquivo CSV
 1. Desenvolvimento do domínio:
    1. Definir as Entities:
