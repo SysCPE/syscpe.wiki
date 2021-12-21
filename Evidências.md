@@ -62,11 +62,11 @@ Critérios de avaliação
 Critérios de avaliação:
 * Individuais:
   * Presença (25%)
-    * Emanuel: 100+ %
-    * Giovanni Aparecido da Silva Oliveira: 100+ %
-    * João: 100+ %
-    * Victor: 100+ %
-    * William: 100+ %
+    * Emanuel: 100 %
+    * Giovanni: 100 %
+    * João: 100 %
+    * Victor: 100 %
+    * William: 100 %
   * Avaliação do Coach, meta-coaches avaliam os coaches (25%)
     Coach: Giovanni Oliveira.
     Avaliação dos membros:
