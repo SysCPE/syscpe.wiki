@@ -8,4 +8,9 @@ Sugerimos que, em ambas as formas, seja criado um Middleware que autentica a req
 DepartmentRouter.post('/update-department', bodyParser(), authenticate(), checkPermission(Permissions.UpdateDepartment), updateDepartment);
 ```
 
-- Histórico dos membros do Administrativo:
+- Histórico dos membros do Administrativo: o Modelo Relacional que propusemos contém as tabelas que pensamos para armazenar os dados do histórico.
+A ideia é criar uma tabela de histórico dos membros do administrativo, que contém um "evento" (por exemplo tranferência, desligamento, promoção à diretoria, etc.). As funções do back-end que geram eventos relevantes deverão criar novas entradas nessa tabela para serem consultadas posteriormente.
+  - Talvez seja interessante criar mais de uma tabela (por exemplo, uma para eventos de transferencia de Depto, uma para eventos de desligamento, etc.), para poder estabelecer as relações de chave estrangeira e garantir a consistência caso sejam deletados departamentos/membros do administrativo.
+
+- Bloco de Alunos e Docentes: Nós modelamos o banco de dados de forma que fosse razoavelmente fácil de extendê-lo para outros blocos.
+Temos o modelo `Members` (que se refere a um membro do CPE de qualquer bloco) e a `AdminMembers` (que se refere a um membro do administrativo), que é uma especialização de `Member`. Os alunos e professores podem ter suas próprias tabelas de especialização, que seriam criados em `src/database/models`. Além disso, as rotas da api referentes a esses blocos podem estar em `api/members/students/` e `api/members/teachers/`, por exemplo.
