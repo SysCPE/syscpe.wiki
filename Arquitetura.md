@@ -3,6 +3,8 @@ Para o desenvolvimento do projeto, utilizamos a Clean Architecture no front-end 
 
 ## Elementos do domínio (back-end)
 Os principais elementos do domínio são as Entities, UseCases e Repositories. Todo o código relativo ao domnínio está no diretório `src/domain/`.
+Para entender como o domínio se relaciona com os outros elementos do sistema, veja a página de [fluxo de dados](https://github.com/SysCPE/syscpe/wiki/Documenta%C3%A7%C3%A3o#fluxo-de-dados-backend).
+
 - Entities: representam os dados dos elementos do domínio. Idealmente serão "leves", usando tipos primitivos para referenciar outros elementos
 do domínio (por exemplo, um `AdminMember` possui um `departmentName` que é uma `string` e não um `DepartmentEntity`).
 É importante poder implementar todas as regras de negócios em cima das Entities (por exemplo, altera-se o departamento de um membro atualizando
