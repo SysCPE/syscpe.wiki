@@ -48,8 +48,13 @@ Critérios de avaliação
     * [COMMIT DE FUNCIONALIDADE #2](https://github.com/SysCPE/syscpe/pull/16/commits/5337d4b2084980f01acb910f15ae1c3d0ece42d4)
     * [COMMIT DE REFACTOR](https://github.com/SysCPE/syscpe/pull/16/commits/11dd4368b600b6542232ae7c0acb8782cb676723)
   * auto organização ("coach invisível")
-* Projeto
-  * demais entregas
+* Projeto (estregas):
+  1. arquitetura inicial de software e deployment na nuvem
+  2. mapeamento de casos de uso e modelo relacional de dados
+  3. aplicação com login e upload de usuários em massa
+  4. arquitetura da informação e layout geral da aplicação
+  5. listagem de usuários
+  6. escopo completo definido com o cliente
 
 
 # Nota 2
@@ -57,7 +62,18 @@ Critérios de avaliação
 Critérios de avaliação:
 * Individuais:
   * Presença (25%)
+    * Emanuel: 100+ %
+    * Giovanni Aparecido da Silva Oliveira: 100+ %
+    * João: 100+ %
+    * Victor: 100+ %
+    * William: 100+ %
   * Avaliação do Coach, meta-coaches avaliam os coaches (25%)
+    Coach: Giovanni Oliveira.
+    Avaliação dos membros:
+    * Emanuel: 100 %
+    * João: 100 %
+    * Victor: 100 %
+    * William: 100 %
 * Equipe:
   * Satisfação do cliente (25%)
   * Projeto (funcionalidades implementadas + manutenibilidade - como outra equipe pode continuar o projeto) (25%)
