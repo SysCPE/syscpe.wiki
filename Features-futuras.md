@@ -4,6 +4,7 @@ Sugerimos que, em ambas as formas, seja criado um Middleware que autentica a req
 
 - Autorização: uma vez autenticado o usuário, é necessário verificar se ele tem permissões para realizar a operação requisitada. Uma forma de fazer isso seria ter uma tabela no BD com todos os tipos de permissões que se deseja dar (por exemplo, "Listar membros do administrativo", "editar departamentos", etc.); e ter uma tabela N..N associando MembrosAdministrativo/Departamentos/GTs a essas permissões. Com isso, poderia ser criado um middleware que recebe o nome de uma permissão e rejeita a requisição caso o usuário autenticado não a possua. Mais concretamente, seria algo como:
 ```ts
+// Permissions seria um Enum cujo valor seria a string ou ID da permissão no BD
 DepartmentRouter.post('/update-department', bodyParser(), authenticate(), checkPermission(Permissions.UpdateDepartment), updateDepartment);
 ```
 
